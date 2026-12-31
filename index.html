@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For us ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap&subset=vietnamese" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="scene">
+
+    <section class="intro" id="intro">
+
+      <div class="usagi-area" id="usagiArea">
+        <img id="usagi" src="usagi.png" alt="Usagi">
+      </div>
+
+      <p class="main-text" id="mainText">Ủa, ai cho anh vô đây z?!</p>
+
+      <p class="sub-text" id="subText">Đừng có nhấn vô người em !!</p>
+
+      <p class="hint" id="hint">chọt thử xem 👀</p>
+
+      <div class="book-entry" id="bookEntry">
+        <button class="open-book" id="openBook">
+
+          <span class="book-cover">
+            <img id="coverImage" src="scrapbook.png" alt="Scrapbook">
+            <span class="cover-fallback" id="coverFallback">HAPPY<br>ANNI 1M</span>
+          </span>
+
+          <span class="open-label">mở cuốn sổ ra</span>
+
+        </button>
+      </div>
+
+    </section>
+
+
+    <section class="memory-frame" id="memoryFrame">
+
+      <section class="book-screen" id="bookScreen">
+
+        <div class="book-heading">một chút kỉ niệm nhỏ tí tẹo</div>
+
+        <div class="book" id="book">
+
+          <div class="book-spine"></div>
+
+          <div class="page page-left" id="leftPage"></div>
+
+          <div class="page page-right" id="rightPage"></div>
+
+          <div class="turn-sheet" id="turnSheet">
+
+            <div class="sheet-face sheet-front" id="sheetFront"></div>
+
+            <div class="sheet-face sheet-back" id="sheetBack"></div>
+
+          </div>
+
+        </div>
+
+        <div class="book-bottom">
+
+          <span id="pageCount">01 — 02</span>
+
+          <span class="drag-note">kéo góc trang để lật</span>
+
+          <button class="close-book" id="closeBook">cất sổ ×</button>
+
+        </div>
+
+      </section>
+
+
+      <section class="final-panel" id="finalPanel">
+
+        <div class="final-usagi">
+          <img src="usagi.png" alt="Usagi" id="finalUsagi">
+        </div>
+
+        <div class="final-content">
+
+          <div class="final-speech" id="finalSpeech">Anh thấy saooo?</div>
+
+          <div class="final-actions" id="finalActions">
+
+            <button class="praise-button" id="praiseButton">
+              Khen em 💗
+            </button>
+
+            <button class="ignore-button" id="ignoreButton">
+              Mặc kệ
+            </button>
+
+          </div>
+
+          <form class="praise-form" id="praiseForm">
+
+            <p class="praise-question">Khen em một câu đi mòoo 🥺</p>
+
+            <textarea
+              id="praiseMessage"
+              placeholder="Viết lời khen ở đây nè..."
+              required
+              maxlength="1000"></textarea>
+
+            <button type="submit" class="send-praise">
+              Gửi lời khen 💌
+            </button>
+
+            <p class="send-status" id="sendStatus"></p>
+
+          </form>
+
+        </div>
+
+      </section>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
